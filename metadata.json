@@ -1,0 +1,6 @@
+{
+  "name": "RestOS",
+  "description": "A refined, Kyoto-inspired restaurant operating system featuring interactive QR ordering, central kitchen coordination, and real-time owner analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
